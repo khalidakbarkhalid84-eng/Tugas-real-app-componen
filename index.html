@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solusi Tugas CSS Komponen</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h2>Solusi Tugas CSS Komponen</h2>
+
+  <!-- 1. Dismissible Alert -->
+  <section class="card">
+    <h3>1. Dismissible Alert (Positioning)</h3>
+    <div class="alert success" id="alertBox">
+      <strong>Informasi Penting:</strong> Ini adalah contoh notifikasi sukses. Klik "X" untuk menutup.
+      <span class="close-btn" onclick="document.getElementById('alertBox').style.display='none'">&times;</span>
+    </div>
+  </section>
+
+  <!-- 2. Profile Card -->
+  <section class="card">
+    <h3>2. Profile Card dengan Status Badge</h3>
+    <div class="profile-card">
+      <img src="/Images/WIN_20250915_06_38_41_Pro.jpg" alt="Profile">
+      <div class="status-badge"></div>
+      <h4>Khalid</h4>
+      <p>Penulis</p>
+    </div>
+  </section>
+
+  <!-- 3. Responsive Pricing Cards -->
+  <section class="card">
+    <h3>3. Responsive Pricing Cards (Flexbox)</h3>
+    <div class="pricing-container">
+      <!-- Paket Dasar -->
+      <div class="pricing-card">
+        <h4 class="title basic">Paket Dasar</h4>
+        <h2>$15</h2>
+        <p>5 Pengguna</p>
+        <p>2 GB Penyimpanan</p>
+        <p>Dukungan Email</p>
+        <button class="btn basic">Pilih Dasar</button>
+      </div>
+
+      <!-- Paket PRO -->
+      <div class="pricing-card pro">
+        <h4 class="title pro">Paket PRO</h4>
+        <h2 class="highlight">$49</h2>
+        <p><strong>20 Pengguna</strong></p>
+        <p><strong>10 GB Penyimpanan</strong></p>
+        <p>Dukungan Prioritas</p>
+        <button class="btn pro">Beli PRO</button>
+      </div>
+
+      <!-- Paket Bisnis -->
+      <div class="pricing-card">
+        <h4 class="title business">Paket Bisnis</h4>
+        <h2>$99</h2>
+        <p>Tidak Terbatas</p>
+        <p>50 GB Penyimpanan</p>
+        <p>Dukungan 24/7</p>
+        <button class="btn business">Hubungi Kami</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
